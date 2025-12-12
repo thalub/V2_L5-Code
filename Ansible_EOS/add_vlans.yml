@@ -1,0 +1,24 @@
+- name: Add VLANs to device(s)
+  hosts: [leaf1 , leaf2]
+  tasks:
+    - name: Add VLAN 10
+      arista.eos.eos_vlans:
+        config:
+          - vlan_id: 10
+            name: DMZ
+            state: active
+    
+    - name: Add VLAN 20
+      arista.eos.eos_vlans:
+        config:
+          - vlan_id: 20
+            name: Internal
+            state: active
+
+    - name: Add VLAN 30
+      arista.eos.eos_vlans:
+        config:
+          - vlan_id: 30
+            name: Sales
+            state: active
+        state: merged

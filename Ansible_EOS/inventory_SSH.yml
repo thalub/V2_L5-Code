@@ -1,0 +1,24 @@
+all:
+  vars:
+    ansible_user: arista
+    ansible_password: c49vgio9zha55alf
+    ansible_network_os: eos
+    ansible_connection: network_cli
+    ansible_become: yes
+    ansible_become_method: enable
+
+  children:
+    spines:
+      hosts:
+        spine1:
+        spine2:
+        spine3:
+        spine4:
+
+    leafs:
+      hosts:
+        leaf1:
+        leaf2:
+        leaf3:
+        leaf4:
+
