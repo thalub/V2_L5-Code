@@ -35,7 +35,7 @@ l3leaf:
   defaults:
     bgp_as: 65100-65199 # Gives a range which will be auto-assigned
     platform: cEOS-lab
-    loopback_ipv4_pool: 192.168.101.0/24 # This is loopback0 (underlay)
+    loopback_ipv4_pool: 192.168.101.0/24 # This is loopback0 (underlay, in config it seems to be overlay)
     vtep_loopback_ipv4_pool: 192.168.102.0/24 # This is loopback1 (VTEP)
     uplink_interfaces: [Ethernet3, Ethernet4, Ethernet5, Ethernet6] # Leaf uplinks
     uplink_switches: [spine1, spine2, spine3, spine4] # Where the leaf uplinks go
